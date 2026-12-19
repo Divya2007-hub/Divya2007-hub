@@ -1,29 +1,37 @@
-# Divya Kumari
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <img src="./light.svg" width="100%" alt="Divya Kumari — Full-stack developer in Bengaluru, focused on backend systems and applied AI. Computer Science and Engineering, class of 2028. Open to software engineering internships.">
+</picture>
 
-**Full-stack developer · Bengaluru, India · Computer Science & Engineering, AMC Engineering College ’28**
+<p align="center">
+  <a href="https://portfolio-ochre-one-69.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/divya-kumari5xxx2t95/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://portfolio-ochre-one-69.vercel.app/Divya_resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="mailto:divyak.dev05@gmail.com">Email</a>
+</p>
 
-[Portfolio](https://portfolio-ochre-one-69.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/divya-kumari5xxx2t95/) · [Résumé](https://portfolio-ochre-one-69.vercel.app/Divya_resume.pdf) · [Email](mailto:divyak.dev05@gmail.com)
+## What I build
 
-I build web applications with Python and TypeScript. I’m especially interested in what happens when an input is ambiguous or a service sends the same event twice. I’m looking for software engineering internships in backend development and applied AI.
+**What does “a little” mean in a family recipe?** That question led me to build [AndaazSe](https://github.com/Divya2007-hub/AndaazSe). Amazon Transcribe and Gemini turn Hindi and English conversations into editable recipes. When a measurement is uncertain, the cook gets the final say. [Try the cookbook →](https://andaazse.duckdns.org/)
 
-## Selected work
+**What happens when a payment event arrives twice?** I co-built [PayTrack](https://github.com/PreDiv-Labs/paytrack-hackathon-2026) to trace spending insights back to verified PayPal Sandbox payments. It checks webhook signatures and prevents repeat events from creating duplicate ledger entries. [Explore the dashboard →](https://paytrack-hackathon-2026.onrender.com/)
 
-| Project | Engineering focus | Try it |
-| --- | --- | --- |
-| [**AndaazSe**](https://github.com/Divya2007-hub/AndaazSe) | Amazon Transcribe and Gemini turn Hindi and English speech into recipes. Cooks can review uncertain measurements before saving them. | [Cookbook](https://andaazse.duckdns.org/) |
-| [**PayTrack**](https://github.com/PreDiv-Labs/paytrack-hackathon-2026) | I co-built a PayPal Sandbox spending assistant that verifies webhook signatures and prevents duplicate ledger entries when events repeat. | [Dashboard](https://paytrack-hackathon-2026.onrender.com/) |
-| [**AccessForge**](https://github.com/Divya2007-hub/AccessForge) | Developers can scan a page for accessibility barriers, understand the impact and review suggested fixes. | [Auditor](https://accessforge-op43.onrender.com/) |
+**How do you turn an accessibility report into a fix?** [AccessForge](https://github.com/Divya2007-hub/AccessForge) helps developers find barriers on a web page, understand who they affect and review suggested changes. [Run an audit →](https://accessforge-op43.onrender.com/)
 
-## Tools I use
+## Engineering toolkit
 
-- **Backend and data** — Python, FastAPI, Node.js, PostgreSQL, MySQL, Prisma
-- **Frontend** — TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Applied AI** — Amazon Transcribe, Gemini, OpenCV, TensorFlow
+| Area | Tools I use |
+| --- | --- |
+| Backend & data | Python, FastAPI, Node.js, PostgreSQL, MySQL, Prisma |
+| Web | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
+| Applied AI | Amazon Transcribe, Gemini, OpenCV, TensorFlow |
 
-## Experience and contributions
+## Experience & contributions
 
 - **Sep–Oct 2026** · Open Source Connect India — contributed to community projects using Git and GitHub.
-- **Aug–Sep 2026** · IBM SkillsBuild and BharatCares — completed a six-week internship in machine learning and applied AI.
+- **Aug–Sep 2026** · IBM SkillsBuild and BharatCares — completed a six-week machine learning and applied AI internship.
 - **2026** · Completed [Google Cloud Gen AI Academy, APAC Edition (Cohort 2)](https://www.linkedin.com/posts/divya-kumari5xxx2t95_genai-generativeai-googlecloud-share-7491408451139469312-0bdP/).
 
-[Explore my repositories](https://github.com/Divya2007-hub?tab=repositories) · [See my contribution history](https://github.com/Divya2007-hub#year-list-container)
+I’m studying Computer Science and Engineering at **AMC Engineering College, Bengaluru**, graduating in 2028.
+
+[Browse my repositories](https://github.com/Divya2007-hub?tab=repositories) · [Contribution activity](https://github.com/Divya2007-hub#js-contribution-activity-description)
