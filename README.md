@@ -22,3 +22,6 @@
 <tr><td colspan="3"><strong>Learning</strong> &nbsp; AMC Engineering College · CSE ’28 &nbsp; · &nbsp; <a href="https://www.linkedin.com/posts/divya-kumari5xxx2t95_genai-generativeai-googlecloud-share-7491408451139469312-0bdP/">Google Cloud Gen AI Academy, APAC · Cohort 2</a></td></tr>
 <tr><td colspan="3" align="center"><a href="https://github.com/Divya2007-hub?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub#js-contribution-activity-description">Contribution activity ↓</a></td></tr>
 </table>
+
+<!-- year -->
+[![Cumulative GitHub contributions in 2026 through December 20. Monthly running totals: 0, 0, 1, 1, 24, 31, 33, 33, 48, 57, 71, 87.](./year-2026.svg)](https://github.com/Divya2007-hub#js-contribution-activity-description)
