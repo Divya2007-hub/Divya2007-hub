@@ -13,7 +13,21 @@ I’m Divya, a computer science student at AMC Engineering College in Bengaluru.
 
 ### 💻 Tech stack
 
-![Python](https://img.shields.io/badge/Python-326792?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-235E9F?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-765A03?style=for-the-badge&logo=javascript&logoColor=white) ![Java](https://img.shields.io/badge/Java-A53D28?style=for-the-badge&logo=openjdk&logoColor=white) ![React](https://img.shields.io/badge/React-12647A?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-25263D?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-056579?style=for-the-badge&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00786B?style=for-the-badge&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-36703D?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-385475?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-503E84?style=for-the-badge&logo=prisma&logoColor=white) ![Amazon Transcribe](https://img.shields.io/badge/Amazon%20Transcribe-924711?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-AC3828?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python" width="54" height="54" title="Python" alt="Python">
+  <img src="https://skillicons.dev/icons?i=java" width="54" height="54" title="Java" alt="Java">
+  <img src="https://skillicons.dev/icons?i=js" width="54" height="54" title="JavaScript" alt="JavaScript">
+  <img src="https://skillicons.dev/icons?i=ts" width="54" height="54" title="TypeScript" alt="TypeScript">
+  <img src="https://skillicons.dev/icons?i=react" width="54" height="54" title="React" alt="React">
+  <img src="https://skillicons.dev/icons?i=nextjs" width="54" height="54" title="Next.js" alt="Next.js">
+  <img src="https://skillicons.dev/icons?i=tailwind" width="54" height="54" title="Tailwind CSS" alt="Tailwind CSS">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="54" height="54" title="Node.js" alt="Node.js">
+  <img src="https://skillicons.dev/icons?i=fastapi" width="54" height="54" title="FastAPI" alt="FastAPI">
+  <img src="https://skillicons.dev/icons?i=postgres" width="54" height="54" title="PostgreSQL" alt="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=prisma" width="54" height="54" title="Prisma" alt="Prisma">
+  <img src="https://skillicons.dev/icons?i=aws" width="54" height="54" title="AWS · Amazon Transcribe" alt="AWS · Amazon Transcribe">
+  <img src="https://skillicons.dev/icons?i=git" width="54" height="54" title="Git" alt="Git">
+</p>
 
 <table>
 <tr><th colspan="3" align="left">✦ &nbsp; Divya’s project desk</th></tr>
