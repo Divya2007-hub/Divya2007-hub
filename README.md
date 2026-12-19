@@ -1,4 +1,4 @@
-![Divya Kumari · Full-stack developer and applied AI · Bengaluru · Open to internships](./coding.svg)
+![Divya Kumari · Full-stack developer and applied AI · Bengaluru · Open to internships · Meet DOKI, my little coding companion.](./doki.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6345AC?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/divya-kumari5xxx2t95/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-42577D?style=for-the-badge&logo=readme&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/Divya_resume.pdf) [![Email](https://img.shields.io/badge/Email-B9374D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyak.dev05@gmail.com)
 
