@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
+<title id="title">Divya Kumari · Full-stack developer</title><desc id="desc">DK robot mascot at a coding desk for Divya Kumari, an engineering student in Bengaluru building web apps with Python, TypeScript and applied AI.</desc>
+<defs>
+<linearGradient id="p" x2=".9" y2="1"><stop stop-color="#b5a0ff"/><stop offset=".6" stop-color="#c3e2ff"/><stop offset="1" stop-color="#60e9d2"/></linearGradient>
+<linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#111a30"/><stop offset="1" stop-color="#090e1c"/></linearGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b5a0ff" opacity=".22"/></pattern>
+<style>@media(prefers-reduced-motion:reduce){#dynamic{display:none}#still{display:inline}}</style>
+</defs>
+<rect x="1" y="1" width="1178" height="608" rx="24" fill="url(#bg)" stroke="#2b3854" stroke-width="2"/>
+<path d="M1 65H1179 M469 65V544 M1 544H1179" stroke="#2b3854" stroke-width="2"/>
+<circle cx="36" cy="33" r="7" fill="#ff766d"/><circle cx="60" cy="33" r="7" fill="#f2b84d"/><circle cx="84" cy="33" r="7" fill="#35c798"/>
+<text x="125" y="40" fill="#acbdd7" font-size="20" font-weight="400" font-family="Consolas,monospace">Divya2007-hub / profile.md</text><text x="914" y="40" fill="#acbdd7" font-size="19" font-weight="400" font-family="Consolas,monospace">Bengaluru, India</text>
+<defs>
+<linearGradient id="shell" x2=".25" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#e5e0ff"/><stop offset="1" stop-color="#968ad9"/></linearGradient>
+<linearGradient id="lid" x2=".5" y2="1"><stop stop-color="#8373d9"/><stop offset="1" stop-color="#393069"/></linearGradient>
+<radialGradient id="sky"><stop stop-color="#473a81"/><stop offset="1" stop-color="#10152f"/></radialGradient>
+<style>@media(prefers-reduced-motion:no-preference){.eyes{transform-origin:235px 268px;animation:blink 5s infinite}.star{animation:shine 3s infinite alternate}.steam{animation:rise 3s infinite}}@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.08)}}@keyframes shine{to{opacity:.35}}@keyframes rise{to{transform:translateY(-14px);opacity:0}}</style></defs>
+<rect x="27" y="90" width="416" height="400" rx="22" fill="url(#sky)"/>
+<rect x="27" y="90" width="416" height="400" fill="url(#dots)"/>
+<path fill="#292351" d="M28 440V310h32v30h31v-62h24v162h228V302h26v-33h25v56h26v-19h22v134Z"/>
+<path stroke="#968bea" stroke-width="5" stroke-dasharray="6 7" d="M40 325v77m33-44v52m308-121v70m49-36v88"/>
+<g class="star" fill="#ffe699"><path id="spark" d="M80 150q2 16 14 18-12 2-14 18-2-16-14-18 12-2 14-18"/><use href="#spark" x="310" y="47"/><use href="#spark" x="53" y="-36"/></g>
+<path fill="#ffeab4" d="M372 119a25 25 0 1 0 27 34q-32 4-27-34"/>
+<g stroke="#171535" stroke-width="5" stroke-linejoin="round">
+<rect x="157" y="325" width="156" height="116" rx="52" fill="url(#shell)"/>
+<path d="M113 264C103 108 367 108 357 264" fill="none" stroke="#b198ff" stroke-width="15"/>
+<rect x="108" y="180" width="254" height="175" rx="78" fill="url(#shell)"/>
+<rect x="130" y="210" width="210" height="122" rx="55" fill="#101932"/>
+<rect x="87" y="237" width="41" height="75" rx="19" fill="url(#lid)"/><rect x="342" y="237" width="41" height="75" rx="19" fill="url(#lid)"/>
+<path d="M235 178v-37" stroke="#d2baff" stroke-width="7"/><path fill="#ff91bd" d="M235 150l-17-16c-12-15 8-28 17-14 9-14 29-1 17 14Z" stroke-width="3"/>
+<g class="eyes" fill="#6dffe4" stroke="none"><rect x="177" y="245" width="21" height="42" rx="11"/><rect x="272" y="245" width="21" height="42" rx="11"/></g>
+<path d="M222 285q13 17 26 0" fill="none" stroke="#82ffe8" stroke-linecap="round"/>
+<g fill="#ff99c4" stroke="none"><ellipse cx="171" cy="294" rx="13" ry="6"/><ellipse cx="299" cy="294" rx="13" ry="6"/></g>
+<path d="M28 423H442V469Q442 489 422 489H48Q28 489 28 469Z" fill="#302951" stroke="none"/>
+<ellipse cx="235" cy="453" rx="153" ry="14" fill="#191836" stroke="none"/>
+<g fill="url(#shell)"><circle cx="137" cy="408" r="29"/><circle cx="333" cy="408" r="29"/></g>
+<path fill="url(#lid)" d="M143 439l-15-84q-2-11 10-11h194q12 0 10 11l-15 84Z"/>
+<rect x="123" y="435" width="224" height="15" rx="7" fill="#b9aaff"/>
+<path d="M406 407q32-4 12 20h-12" fill="none" stroke="#ffc59c" stroke-width="7"/>
+<path fill="#ffc59c" d="M365 396h46v34q0 13-14 13h-18q-14 0-14-13Z"/>
+<path class="steam" d="M386 386q10-8 1-16t2-15" fill="none" stroke="#fff" opacity=".7"/>
+<path fill="#60e9bb" d="M75 406q-40-18-30-44 22 3 27 31-3-46 24-51 9 24-14 50 9-18 25-13-4 22-32 27Z" stroke-width="3"/>
+<path d="M51 404h49l-7 39H58Z" fill="#b397ff"/>
+</g><text x="235" y="402" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="28" fill="#acffec">&lt;DK/&gt;</text><text x="34" y="525" fill="#acbdd7" font-size="18" font-weight="400" font-family="Consolas,monospace">DK / BOT</text><text x="267" y="525" fill="#b5a0ff" font-size="18" font-weight="400" font-family="Consolas,monospace">CODE CORNER</text>
+<text x="516" y="135" fill="#b5a0ff" font-size="22" font-weight="400" font-family="Consolas,monospace">~/divya $ whoami</text><text x="512" y="222" fill="#f6f7ff" font-size="76" font-weight="700" font-family="Arial,sans-serif">Divya Kumari</text>
+<g id="dynamic"><g opacity="1"><text x="516" y="275" fill="#60e9d2" font-size="32" font-weight="600" font-family="Arial,sans-serif">Full-stack developer</text><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.31;.333;.643;.666;.976;1" values="1;1;0;0;0;0;1"/></g><g opacity="0"><text x="516" y="275" fill="#60e9d2" font-size="32" font-weight="600" font-family="Arial,sans-serif">Applied AI developer</text><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.31;.333;.643;.666;.976;1" values="0;0;1;1;0;0;0"/></g><g opacity="0"><text x="516" y="275" fill="#60e9d2" font-size="32" font-weight="600" font-family="Arial,sans-serif">Open source contributor</text><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;.31;.333;.643;.666;.976;1" values="0;0;0;0;1;1;0"/></g><rect x="739" y="115" width="11" height="23" fill="#60e9d2"><animate attributeName="opacity" values="1;.15;1" dur="1.6s" repeatCount="indefinite"/></rect></g>
+<g id="still" display="none"><text x="516" y="275" fill="#60e9d2" font-size="32" font-weight="600" font-family="Arial,sans-serif">Full-stack developer</text></g>
+<path d="M516 314H1133" stroke="#2b3854" stroke-width="2"/>
+<text x="516" y="364" fill="#b5a0ff" font-size="19" font-weight="700" font-family="Consolas,monospace">FOCUS</text><text x="658" y="364" fill="#f6f7ff" font-size="23" font-weight="400" font-family="Arial,sans-serif">Backend systems &amp; applied AI</text><text x="516" y="411" fill="#b5a0ff" font-size="19" font-weight="700" font-family="Consolas,monospace">STACK</text><text x="658" y="411" fill="#f6f7ff" font-size="23" font-weight="400" font-family="Arial,sans-serif">Python · TypeScript · FastAPI</text><text x="516" y="458" fill="#b5a0ff" font-size="19" font-weight="700" font-family="Consolas,monospace">BUILDING</text><text x="658" y="458" fill="#f6f7ff" font-size="23" font-weight="400" font-family="Arial,sans-serif">AndaazSe · PayTrack · AccessForge</text><text x="516" y="505" fill="#b5a0ff" font-size="19" font-weight="700" font-family="Consolas,monospace">STUDIES</text><text x="658" y="505" fill="#f6f7ff" font-size="23" font-weight="400" font-family="Arial,sans-serif">Computer Science · Class of 2028</text>
+<circle cx="38" cy="577" r="6" fill="#60e9d2"/><text x="60" y="584" fill="#60e9d2" font-size="20" font-weight="400" font-family="Consolas,monospace">Open to software engineering internships</text><text x="916" y="584" fill="#acbdd7" font-size="19" font-weight="400" font-family="Consolas,monospace">@Divya2007-hub</text>
+</svg>
