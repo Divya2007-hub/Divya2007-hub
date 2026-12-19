@@ -1,4 +1,4 @@
-![Divya Kumari · Full-stack developer and applied AI · Bengaluru · Open to internships](./studio.svg)
+![Divya Kumari · Full-stack developer and applied AI · Bengaluru · Open to internships](./coding.svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6345AC?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/divya-kumari5xxx2t95/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-42577D?style=for-the-badge&logo=readme&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/Divya_resume.pdf) [![Email](https://img.shields.io/badge/Email-B9374D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyak.dev05@gmail.com)
 
@@ -24,14 +24,4 @@
 
 **Experience** · Open Source Connect India · IBM SkillsBuild / BharatCares · [Google Cloud Gen AI Academy](https://www.linkedin.com/posts/divya-kumari5xxx2t95_genai-generativeai-googlecloud-share-7491408451139469312-0bdP/)
 
-### GitHub activity
-
-Snapshot · 20 December 2026 &nbsp; · &nbsp; [Live contributions ↓](https://github.com/Divya2007-hub#js-contribution-activity-description) &nbsp; · &nbsp; [Repositories](https://github.com/Divya2007-hub?tab=repositories)
-
-<img src="./numbers.svg" width="49%" alt="91 contributions across 42 days"> <img src="./languages.svg" width="49%" alt="Python and JavaScript lead by public original repository count">
-
-![Two-day current streak and five-day longest streak](./streak.svg)
-
-![2026 contributions by month through December 20](./activity.svg)
-
-![Animated snake collecting active days from December 21, 2025 to December 20, 2026](./snake.svg)
+[![DK snake · contribution days through December 20, 2026](./dk-trail.svg)](https://github.com/Divya2007-hub#js-contribution-activity-description)
