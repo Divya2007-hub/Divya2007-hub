@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <img src="./light.svg" width="100%" alt="Divya Kumari — Full-stack developer in Bengaluru, focused on backend systems and applied AI. Computer Science and Engineering, class of 2028. Open to software engineering internships.">
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=2">
+  <img src="./light.svg?v=2" width="100%" alt="Divya Kumari — Full-stack developer in Bengaluru, focused on backend systems and applied AI. Computer Science and Engineering, class of 2028. Open to software engineering internships.">
 </picture>
 
 <p align="center">
@@ -35,3 +35,4 @@
 I’m studying Computer Science and Engineering at **AMC Engineering College, Bengaluru**, graduating in 2028.
 
 [Browse my repositories](https://github.com/Divya2007-hub?tab=repositories) · [Contribution activity](https://github.com/Divya2007-hub#js-contribution-activity-description)
+
