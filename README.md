@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg?v=2">
-  <img src="./light.svg?v=2" width="100%" alt="Divya Kumari — Full-stack developer in Bengaluru, focused on backend systems and applied AI. Computer Science and Engineering, class of 2028. Open to software engineering internships.">
+  <source media="(prefers-color-scheme: dark)" srcset="./portrait-dark.svg">
+  <img src="./portrait-light.svg" width="100%" alt="Divya Kumari — Full-stack developer in Bengaluru, focused on backend systems and applied AI. Computer Science and Engineering, class of 2028. Open to software engineering internships.">
 </picture>
 
 <p align="center">
