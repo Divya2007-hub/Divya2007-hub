@@ -110,12 +110,12 @@ def backdrop():
         b+=f'<circle cx="{x}" cy="{y}" r="45" opacity=".25" fill="url(#light)">{pulse(".08;.45;.08",x%3+4)}</circle>'
     return b+sparkles(1200,325,10)
 def banner():
-    b=backdrop()+group('<g opacity=".92">'+rect(0,0,565,273,bg,9)+'</g>'+frame(565,273),70,88)
-    for title,x,y,s,c in [("DIVYA",207,109,10,cream),("KUMARI",212,198,8,blush)]:
-        b+=pixel(title,x+3,y+5,s,'#743f79')+pixel(title,x,y,s,c)
-    b+=text(352,292,'AI & Full-Stack Developer',25,cream,'middle',700)+text(352,330,'Brewing code, creativity and a little bit of magic.',22,lilac,'middle',500)
-    b+=oval(881,347,178,14,'#351e41')+group(choice(timed(mascot(),.001,3,8)+timed(mascot('type'),3,8,8),mascot()),860,116,3.3)+group(laptop(),939,346,2.25)+group(mug(),715,345,2.45)
-    save('banners/welcome.svg',1200,400,b+frame(1200,400),"DIVYA KUMARI")
+    b='<defs><linearGradient id="base" x2="1" y2=".5"><stop stop-color="#10131f"/><stop offset="1" stop-color="#211d34"/></linearGradient><radialGradient id="halo"><stop stop-color="#a88af9" stop-opacity=".24"/><stop offset="1" stop-color="#8b73e6" stop-opacity="0"/></radialGradient></defs>'
+    b+=rect(0,0,1200,330,'url(#base)',24)+'<ellipse cx="957" cy="167" rx="328" ry="286" fill="url(#halo)"/>'
+    b+=rect(69,59,66,6,'#b8a2ff',3)+text(63,151,'DIVYA KUMARI',79,'#fafaff','start',750)
+    b+=text(68,209,'AI & Full-Stack Developer',37,'#c8b8ff','start',600)+text(69,267,'Brewing code, creativity and a little bit of magic.',25,'#d6d5e5','start',400)
+    b+=oval(966,278,154,10,'#171526')+group(choice(timed(mascot(),.001,3,8)+timed(mascot('type'),3,8,8),mascot()),949,55,3.18)+group(laptop(),1030,276,2.24)
+    save('banners/welcome.svg',1200,330,b,'DIVYA KUMARI | AI & Full-Stack Developer')
 def closing():
     b=backdrop()+group('<g opacity=".93">'+rect(0,0,540,186,bg,8)+'</g>'+frame(540,186),76,135)
     b+=text(346,195,'Thanks for stopping by!',35,cream,'middle')+text(346,254,"See you in the next commit. ♡",30,blush,'middle',750)+star(346,287,2)
