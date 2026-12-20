@@ -1,0 +1,15 @@
+name: Refresh the garden
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mascot-journal
+  cancel-in-progress: false
+jobs:
+  update:
+    uses: ./.github/workflows/update-stats.yml
+    permissions:
+      contents: write

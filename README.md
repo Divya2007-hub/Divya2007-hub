@@ -1,27 +1,40 @@
-![Divya Kumari · Full-stack developer and applied AI · Bengaluru · Open to internships · Meet DOKI, my little coding companion.](./doki.svg)
+<h1><img src="assets/banners/welcome.svg" width="100%" alt="DIVYA KUMARI | AI &amp; Full-Stack Developer. Brewing code, creativity and a little bit of magic."></h1>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6345AC?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/divya-kumari5xxx2t95/) [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-42577D?style=for-the-badge&logo=readme&logoColor=white)](https://portfolio-ochre-one-69.vercel.app/Divya_resume.pdf) [![Email](https://img.shields.io/badge/Email-B9374D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyak.dev05@gmail.com)
+I’m <strong>Divya Kumari</strong>, a Computer Science and Engineering student at AMC Engineering College in Bengaluru, graduating in 2028. I build full-stack applications and AI agents, with a focus on voice interfaces and reliable APIs.
 
-### Tech stack
+<a href="https://portfolio-ochre-one-69.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/divya-kumari5xxx2t95/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub">GitHub</a> &nbsp; · &nbsp; <a href="mailto:divyak.dev05@gmail.com">Email</a>
 
-<img src="https://skillicons.dev/icons?i=python" width="39" height="39" alt="Python" valign="middle"> <strong>Python</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=java" width="39" height="39" alt="Java" valign="middle"> <strong>Java</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=js" width="39" height="39" alt="JavaScript" valign="middle"> <strong>JavaScript</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=ts" width="39" height="39" alt="TypeScript" valign="middle"> <strong>TypeScript</strong>
+<h3>Tech stack</h3>
 
-<img src="https://skillicons.dev/icons?i=react" width="39" height="39" alt="React" valign="middle"> <strong>React</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=nextjs" width="39" height="39" alt="Next.js" valign="middle"> <strong>Next.js</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=tailwind" width="39" height="39" alt="Tailwind CSS" valign="middle"> <strong>Tailwind CSS</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=nodejs" width="39" height="39" alt="Node.js" valign="middle"> <strong>Node.js</strong>
+<img src="assets/tech-icons/0.svg" width="22" alt=""> &nbsp;<strong>Languages</strong> &nbsp; Python · TypeScript · JavaScript · Java<br>
+<img src="assets/tech-icons/1.svg" width="22" alt=""> &nbsp;<strong>Web</strong> &nbsp; React · Next.js · Tailwind CSS · FastAPI · Node.js · REST APIs<br>
+<img src="assets/tech-icons/3.svg" width="22" alt=""> &nbsp;<strong>AI</strong> &nbsp; Strands Agents · Gemini · Amazon Transcribe<br>
+<img src="assets/tech-icons/5.svg" width="22" alt=""> &nbsp;<strong>Data and cloud</strong> &nbsp; PostgreSQL · SQLite · Prisma · AWS · Vercel · Render<br>
+<img src="assets/tech-icons/6.svg" width="22" alt=""> &nbsp;<strong>Tools</strong> &nbsp; Docker · pytest · Vite · Git · GitHub · GitHub Actions
 
-<img src="https://skillicons.dev/icons?i=fastapi" width="39" height="39" alt="FastAPI" valign="middle"> <strong>FastAPI</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=postgres" width="39" height="39" alt="PostgreSQL" valign="middle"> <strong>PostgreSQL</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=prisma" width="39" height="39" alt="Prisma" valign="middle"> <strong>Prisma</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=aws" width="39" height="39" alt="AWS · Amazon Transcribe" valign="middle"> <strong>Amazon Transcribe</strong> &nbsp; &nbsp; <img src="https://skillicons.dev/icons?i=git" width="39" height="39" alt="Git" valign="middle"> <strong>Git</strong>
-
-### Project desk
+<h3>Selected projects</h3>
 
 <table>
-<tr>
-<td width="33%" valign="top" align="center"><a href="https://andaazse.duckdns.org/"><img height="145" src="https://raw.githubusercontent.com/Divya2007-hub/portfolio/main/andaazse.webp" alt="AndaazSe preview"></a><br><br><strong>AndaazSe</strong><br>Turn Hindi and English speech into editable recipes.<br><br><a href="https://andaazse.duckdns.org/">Live demo ↗</a> · <a href="https://github.com/Divya2007-hub/AndaazSe">Code</a></td>
-<td width="33%" valign="top" align="center"><a href="https://paytrack-hackathon-2026.onrender.com/"><img height="145" src="https://raw.githubusercontent.com/Divya2007-hub/portfolio/main/paytrack.jpg" alt="PayTrack preview"></a><br><br><strong>PayTrack</strong><br>Verify PayPal events and prevent duplicate ledger entries.<br><br><a href="https://paytrack-hackathon-2026.onrender.com/">Live demo ↗</a> · <a href="https://github.com/PreDiv-Labs/paytrack-hackathon-2026">Code</a></td>
-<td width="33%" valign="top" align="center"><a href="https://accessforge-op43.onrender.com/"><img height="145" src="https://raw.githubusercontent.com/Divya2007-hub/portfolio/main/accessforge.jpg" alt="AccessForge preview"></a><br><br><strong>AccessForge</strong><br>Find accessibility barriers and explore suggested fixes.<br><br><a href="https://accessforge-op43.onrender.com/">Live demo ↗</a> · <a href="https://github.com/Divya2007-hub/AccessForge">Code</a></td>
-</tr>
+<tr><td width="50%" valign="top"><strong><a href="https://github.com/Divya2007-hub/AndaazSe">Andaaz Se</a></strong> &nbsp; · &nbsp; <a href="https://andaazse.duckdns.org/">Demo ↗</a><br>Turn family recipes spoken in Hindi or English into editable instructions with measurements.<br><em>Next.js · FastAPI · Strands Agents</em></td><td width="50%" valign="top"><strong><a href="https://github.com/PreDiv-Labs/paytrack-hackathon-2026">PayTrack</a></strong> &nbsp; · &nbsp; <a href="https://paytrack-hackathon-2026.onrender.com/">Demo ↗</a><br>Check PayPal webhook signatures and prevent duplicate ledger entries when events repeat.<br><em>TypeScript · PayPal Sandbox</em></td></tr>
+<tr><td width="50%" valign="top"><strong><a href="https://github.com/Divya2007-hub/CampusFix">CampusFix</a></strong> &nbsp; · &nbsp; <a href="https://campusfix-chzs.onrender.com/">Demo ↗</a><br>Route campus reports to the right department and let students track progress by ID.<br><em>Python · FastAPI · SQLite</em></td><td width="50%" valign="top"><strong><a href="https://github.com/Divya2007-hub/VidyaLite">VidyaLite</a></strong> &nbsp; · &nbsp; <a href="https://vidyalite-two.vercel.app/">Demo ↗</a><br>Practise lessons offline and sync saved progress through a Supabase account.<br><em>HTML · JavaScript · Supabase</em></td></tr>
+<tr><td width="50%" valign="top"><strong><a href="https://github.com/Divya2007-hub/AccessForge">AccessForge</a></strong> &nbsp; · &nbsp; <a href="https://accessforge-op43.onrender.com/">Demo ↗</a><br>Audit websites in Chromium and review suggested accessibility fixes.<br><em>TypeScript · axe-core · Chromium</em></td><td width="50%" valign="top"><strong><a href="https://github.com/Divya2007-hub/AEGIS2036">AEGIS 2036</a></strong> &nbsp; · &nbsp; <a href="https://aegis-2036-divya2007-hub.vercel.app/">Demo ↗</a><br>Simulate crisis scenarios and compare the consequences of different decisions.<br><em>JavaScript · Vite · Gemini</em></td></tr>
 </table>
 
-**Education** · AMC Engineering College, Bengaluru · B.E. in Computer Science & Engineering, 2028
+<h3>GitHub activity</h3>
 
-**Experience** · Open Source Connect India · IBM SkillsBuild / BharatCares · [Google Cloud Gen AI Academy](https://www.linkedin.com/posts/divya-kumari5xxx2t95_genai-generativeai-googlecloud-share-7491408451139469312-0bdP/)
+<img src="assets/stats/journal.svg" width="100%" alt="GitHub statistics for the past year. See the activity breakdown for counts and sources.">
 
-[![DK snake · contribution days through December 20, 2026](./dk-trail.svg)](https://github.com/Divya2007-hub#js-contribution-activity-description)
+<a href="assets/stats/summary.md">Activity breakdown</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub#js-contribution-activity-description">Live calendar</a>
+
+<img src="assets/animations/garden.svg" width="100%" alt="A brown mascot hops through the contribution garden. Each flower marks an active week.">
+
+<h3>Experience and achievements</h3>
+
+<strong>Internship</strong> · ML and Applied AI, IBM SkillsBuild / BharatCares (Aug–Sep 2026).<br>
+<strong>Open source</strong> · Open Source Connect India (Sep–Oct 2026). GitHub achievements include Pull Shark and Quickdraw.<br>
+<strong>Hackathons</strong> · HACTOPUS 2025 and a solar flare forecasting proposal for Bharatiya Antariksh Hackathon 2026.<br>
+<strong>Learning</strong> · Google Cloud Gen AI Academy (APAC, Cohort 2), NPTEL Basic Linear Algebra (IIT Bombay) and Career Essentials in Generative AI (Microsoft and LinkedIn).
+
+I’m developing voice tools for Andaaz Se and issue tracking for CampusFix while learning to deploy and test AI agents in the cloud. I’m open to software engineering internships, open-source projects and hackathon teams.
+
+<img src="assets/animations/goodnight.svg" width="100%" alt="A brown mascot takes a coffee break, naps, wakes and resumes coding. Thanks for stopping by! See you in the next commit. ♡">

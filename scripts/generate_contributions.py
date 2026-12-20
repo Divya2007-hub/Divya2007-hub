@@ -1,0 +1,118 @@
+"""Render the garden from GitHub's public GraphQL contribution calendar."""
+import json, os, sys
+from urllib.parse import urlencode
+from datetime import date, timedelta, datetime, timezone
+from urllib.request import Request, urlopen
+from collections import Counter
+from generate_animations import (A, save, rect, text, picture, star, move, group,
+    mascot, frame, choice, pulse, sparkles, cream, lilac, gold, blush, bg)
+USER='Divya2007-hub'
+QUERY="""query Cafe($login:String!, $start:DateTime!, $end:DateTime!, $after:String) {
+ user(login:$login) {
+  contributionsCollection(from:$start,to:$end) {
+   contributionCalendar { weeks { contributionDays { date contributionCount } } }
+  }
+  repositories(first:100,after:$after,privacy:PUBLIC,ownerAffiliations:[OWNER]) {
+   pageInfo { hasNextPage endCursor }
+   nodes { stargazerCount isFork primaryLanguage {name} }
+  }
+ }
+}"""
+def search_count(kind, query):
+    url='https://api.github.com/search/'+kind+'?'+urlencode({'q':query,'per_page':1})
+    req=Request(url,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],
+                     'Accept':'application/vnd.github+json','User-Agent':'DivyaProfile'})
+    with urlopen(req,timeout=40) as response:
+        result=json.load(response)
+    if result['incomplete_results']:raise ValueError('Incomplete search; preserving last good snapshot')
+    return result['total_count']
+
+def collect():
+    now=datetime.now(timezone.utc)
+    first=now.date()-timedelta(days=364)
+    variables=dict(login=USER,start=first.isoformat()+'T00:00:00Z',end=now.strftime('%Y-%m-%dT%H:%M:%SZ'),after=None)
+    repos=[]
+    while True:
+        req=Request('https://api.github.com/graphql',data=json.dumps(dict(query=QUERY,variables=variables)).encode(),
+                    headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Content-Type':'application/json','User-Agent':'DivyaProfile'})
+        with urlopen(req,timeout=40) as r:
+            obj=json.load(r)
+        if obj.get('errors'): raise ValueError(obj['errors'])
+        user=obj['data']['user']
+        collection=user['contributionsCollection']
+        page=user['repositories']
+        repos.extend(page['nodes'])
+        if not page['pageInfo']['hasNextPage']:break
+        variables['after']=page['pageInfo']['endCursor']
+    counts={d['date']:d['contributionCount'] for w in collection['contributionCalendar']['weeks'] for d in w['contributionDays']}
+    days=[counts[(first+timedelta(days=i)).isoformat()] for i in range(365)]
+    orig=[r for r in repos if not r['isFork']]
+    langs=Counter(r['primaryLanguage']['name'] for r in orig if r['primaryLanguage'])
+    prefix=f'author:{USER} is:public '
+    span=f'{first.isoformat()}..{now.date().isoformat()}'
+    commits=search_count('commits',prefix+'author-date:'+span)
+    prs=search_count('issues',prefix+'is:pr created:'+span)
+    issues=search_count('issues',prefix+'is:issue created:'+span)
+    return dict(end=now.date().isoformat(),days=days,repos=len(repos),languages=dict(langs),
+                stars=sum(r['stargazerCount'] for r in orig),commits=commits,
+                prs=prs,issues=issues)
+def streaks(days):
+    run=best=0
+    for n in days:
+        run=run+1 if n else 0
+        best=max(run,best)
+    return run,best
+def render(d):
+    days=d['days']
+    if len(days)!=365 or not all(isinstance(n,int) and n>=0 for n in days): raise ValueError('Incomplete calendar')
+    end=date.fromisoformat(d['end']); first=end-timedelta(days=364)
+    offset=(first.weekday()+1)%7
+    current,best=streaks(days)
+    stamp=f'{first:%d %b %Y} – {end:%d %b %Y}'
+    board=rect(0,0,1100,228,bg,18)+text(32,38,stamp,21,lilac)
+    metrics=[('Contributions',sum(days)),('Indexed commits',d.get('commits')),('Pull requests',d.get('prs')),('Issues',d.get('issues')),('Public repos',d['repos']),('Stars earned',d.get('stars')),('Active days',sum(n>0 for n in days)),('Streak / best',f'{current} / {best} d')]
+    for i,(name,value) in enumerate(metrics):
+        x=32+i%4*267
+        y=85+i//4*55
+        board+=text(x,y,name,20,lilac)
+        board+=text(x+231,y,value if value is not None else '—',24,cream,'end',700)
+    board+=rect(32,166,1036,1,'#5e4b7b')
+    langs=sorted(d['languages'].items(),key=lambda pair:(-pair[1],pair[0]))
+    board+=text(32,205,'Top languages',21,lilac)+text(213,205,'    ·    '.join(f'{k}  {v}' for k,v in langs[:5]),22,cream)
+    note='Public search counts for commits, PRs and issues. Languages and stars exclude forks.'
+    if any(v is None for _,v in metrics):note+='   —  Awaiting API sync.'
+    board+=text(1068,38,'Public activity',21,lilac,'end')
+    save('stats/journal.svg',1100,228,board,'GitHub activity '+stamp)
+    report=['# GitHub activity',stamp]+[f'- {name} — {v}' for name,v in metrics]
+    report+=['','## Public repositories by primary language']+[f'- {k} — {v}' for k,v in langs]
+    report+=['',note,'','## Active dates (UTC)']+[f'- {first+timedelta(days=i)} — {n}' for i,n in enumerate(days) if n]
+    (A/'stats/summary.md').write_text(chr(10).join(report)+chr(10),encoding='utf8')
+    b=picture('banners/yard.jpg' ,1200,400)+sparkles(1200,365,12)
+    b+=text(600,54,'Contribution garden',34,cream,'middle',700)
+    flowers=''
+    for i,n in enumerate(days):
+        w,r=divmod(i+offset,7)
+        x=123+w*18;y=90+r*18
+        color=['#493460','#9466bc','#c38de9','#efb7df','#ffde98'][min(n,4)]
+        b+=rect(x,y,15,15,color,3)
+    for w in range(53):
+        qty=sum(n for i,n in enumerate(days) if (i+offset)//7==w)
+        if not qty: continue
+        x=131+w*18;y=329-min(65,qty*6)
+        flower=rect(-2,y,4,340-y,'#9ecfaa')+rect(-10,y+12,9,5,'#6fba95')+rect(1,y+8,9,5,'#92d6ae')
+        for a,c in [(0,-6),(0,6),(-6,0),(6,0)]:flower+=rect(a-4,y+c-4,8,8,blush if qty>3 else lilac,2)
+        flower+=rect(-3,y-3,6,6,gold)
+        at=.034+w*.0087
+        flowers+=group(f'<g>{flower}<animate attributeName="opacity" dur="18s" values="0;0;1;1;0" keyTimes="0;{at};{at+.012};.96;1" repeatCount="indefinite"/></g>',x,0)
+    b+=text(600,245,'Each flower marks a week with contributions.',22,cream,'middle')
+    hop=move(group(mascot(),0,270,1.42),'0 0;0 -17;0 -23;0 -17;0 0',.6)
+    walker=move(hop+move(star(50,298,2),'0 0;4 -24;0 0',.9),'75 0;1125 0;75 0',18)
+    b+=choice(flowers+walker,group(mascot(),600,270,1.42))+frame(1200,400)
+    save('animations/garden.svg',1200,400,b,'Contribution garden '+stamp)
+if __name__=='__main__':
+    cache=A/'stats/activity.json'
+    if '--fetch' in sys.argv:
+        record=collect()
+        render(record)
+        cache.write_text(json.dumps(record,indent=2,sort_keys=True)+'\n',encoding='utf8')
+    else:render(json.loads(cache.read_text(encoding='utf8')))
