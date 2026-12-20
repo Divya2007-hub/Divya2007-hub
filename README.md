@@ -75,6 +75,6 @@ In <strong>Andaaz Se</strong>, I’m working on turning spoken recipes into inst
 
 <a href="assets/stats/summary.md">View activity as text</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub?tab=repositories">Repositories</a> &nbsp; · &nbsp; <a href="https://github.com/Divya2007-hub#js-contribution-activity-description">Live calendar</a>
 
-<img src="assets/animations/garden.svg" width="100%" alt="A brown mascot hops through the contribution garden. Each flower marks an active week.">
+<img src="assets/animations/garden.svg" width="100%" alt="A brown mascot waters the contribution garden. Each flower marks an active week.">
 
 <img src="assets/animations/goodnight.svg" width="100%" alt="A brown mascot takes a coffee break, naps, wakes and resumes coding. Thanks for stopping by! See you in the next commit. ♡">

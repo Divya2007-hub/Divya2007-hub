@@ -87,28 +87,51 @@ def render(d):
     report+=['','## Public repositories by primary language']+[f'- {k} — {v}' for k,v in langs]
     report+=['',note,'','## Active dates (UTC)']+[f'- {first+timedelta(days=i)} — {n}' for i,n in enumerate(days) if n]
     (A/'stats/summary.md').write_text(chr(10).join(report)+chr(10),encoding='utf8')
-    b=picture('banners/yard.jpg' ,1200,400)+sparkles(1200,365,12)
-    b+=text(600,54,'Contribution garden',34,cream,'middle',700)
-    flowers=''
+    garden(days,first,offset,stamp)
+
+def garden(days,first,offset,stamp):
+    b=rect(0,0,1200,360,'#201a33',20)
+    b+=text(32,44,'Contribution garden',31,'#faf5ff','start',700)
+    colors=['#3b3153','#8057ba','#b48beb','#e9b3ed','#ffda9b']
+    b+=text(944,41,'Less',20,lilac,'end')+text(1102,41,'More',20,lilac)
+    for index,color in enumerate(colors):
+        b+=rect(959+index*27,25,20,20,color,4)
+    weeks=Counter()
+    last_month=-100
     for i,n in enumerate(days):
         w,r=divmod(i+offset,7)
-        x=123+w*18;y=90+r*18
-        color=['#493460','#9466bc','#c38de9','#efb7df','#ffde98'][min(n,4)]
-        b+=rect(x,y,15,15,color,3)
-    for w in range(53):
-        qty=sum(n for i,n in enumerate(days) if (i+offset)//7==w)
-        if not qty: continue
-        x=131+w*18;y=329-min(65,qty*6)
-        flower=rect(-2,y,4,340-y,'#9ecfaa')+rect(-10,y+12,9,5,'#6fba95')+rect(1,y+8,9,5,'#92d6ae')
-        for a,c in [(0,-6),(0,6),(-6,0),(6,0)]:flower+=rect(a-4,y+c-4,8,8,blush if qty>3 else lilac,2)
-        flower+=rect(-3,y-3,6,6,gold)
-        at=.034+w*.0087
-        flowers+=group(f'<g>{flower}<animate attributeName="opacity" dur="18s" values="0;0;1;1;0" keyTimes="0;{at};{at+.012};.96;1" repeatCount="indefinite"/></g>',x,0)
-    b+=text(600,245,'Each flower marks a week with contributions.',22,cream,'middle')
-    hop=move(group(mascot(),0,270,1.42),'0 0;0 -17;0 -23;0 -17;0 0',.6)
-    walker=move(hop+move(star(50,298,2),'0 0;4 -24;0 0',.9),'75 0;1125 0;75 0',18)
-    b+=choice(flowers+walker,group(mascot(),600,270,1.42))+frame(1200,400)
-    save('animations/garden.svg',1200,400,b,'Contribution garden '+stamp)
+        day=first+timedelta(days=i)
+        x,y=109+w*20,91+r*20
+        if day.day==1 and x-last_month>=60 and x<1150:
+            b+=text(x,79,day.strftime('%b'),19,lilac)
+            last_month=x
+        b+=rect(x,y,17,17,colors[min(n,4)],3)
+        weeks[w]+=n
+    for r,label in [(1,'Mon'),(3,'Wed'),(5,'Fri')]:
+        b+=text(89,106+r*20,label,20,lilac,'end')
+    b+=rect(33,334,1134,3,'#514466',1)
+    for w,qty in weeks.items():
+        if not qty:continue
+        h=17+min(12,qty*2)
+        flower=rect(-1.5,0,3,h,'#8ccdaf')+rect(-7,9,6,4,'#6bb99b')+rect(1,6,6,4,'#96ddba')
+        for dx,dy in [(0,-5),(0,5),(-5,0),(5,0)]:
+            flower+=rect(dx-3,dy-3,6,6,blush if qty>3 else lilac,1)
+        flower+=rect(-2.5,-2.5,5,5,gold)
+        # Small blooms open as the spout crosses each active week.
+        t=.04+.88*w/52
+        grow=f'<animateTransform attributeName="transform" type="scale" values=".76;.76;1.12;1;1;.76" keyTimes="0;{t};{t+.012};{t+.038};.97;1" dur="22s" repeatCount="indefinite"/>'
+        b+=group('<g>'+group(flower,0,-h)+grow+'</g>',117+20*w,334)
+    can='<path d="M27 56H17V46H28M44 55L57 42H62" stroke="#a08ce6" stroke-width="5" fill="none"/>'
+    can+=rect(24,46,24,20,'#9073cf',3)+rect(23,45,26,4,'#d2baff',1)+rect(28,51,4,11,'#bc9bec')+rect(58,39,7,9,lilac,1)
+    pour=move(group(can,-23,-49),'0;8;8;0;0',2,'rotate')
+    drops=''
+    for j in range(3):
+        dot=rect(-1,-2,3,5,'#98e4ff',1)
+        drops+=move(dot,f'63 48;{65+j*2} 55;{62+j*3} 69',.56,start=.18*j)
+    host=group(mascot('water')+group(pour,23,49)+drops,0,248,1.12)
+    walk='<g>'+host+'<animateTransform attributeName="transform" type="translate" values="46 0;46 0;1086 0;1086 0;46 0;46 0" keyTimes="0;.04;.92;.96;.98;1" dur="22s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.94;.96;.98;1" dur="22s" repeatCount="indefinite"/></g>'
+    b+=choice(walk,group(mascot('water')+can,46,248,1.12))
+    save('animations/garden.svg',1200,360,b,'Contribution garden '+stamp+'. Each flower marks an active week.')
 if __name__=='__main__':
     cache=A/'stats/activity.json'
     if '--fetch' in sys.argv:

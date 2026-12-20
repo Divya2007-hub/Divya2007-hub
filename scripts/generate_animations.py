@@ -117,8 +117,10 @@ def banner():
     b+=oval(966,278,154,10,'#171526')+group(choice(timed(mascot(),.001,3,8)+timed(mascot('type'),3,8,8),mascot()),949,55,3.18)+group(laptop(),1030,276,2.24)
     save('banners/welcome.svg',1200,330,b,'DIVYA KUMARI | AI & Full-Stack Developer')
 def closing():
-    b=backdrop()+group('<g opacity=".93">'+rect(0,0,540,186,bg,8)+'</g>'+frame(540,186),76,135)
-    b+=text(346,195,'Thanks for stopping by!',35,cream,'middle')+text(346,254,"See you in the next commit. ♡",30,blush,'middle',750)+star(346,287,2)
+    b=rect(0,0,1200,206,'#201a33',20)
+    b+=text(74,94,'Thanks for stopping by!',46,'#faf5ff','start',700)
+    b+=text(76,146,'See you in the next commit. ♡',31,lilac,'start',500)
+    b+=rect(782,182,337,4,'#63517d',2)
     timeline=[(.001,2,'sip'),(2,3,'stretch'),(3,4,'yawn'),(4,8,'sleep'),(8,9,'stretch'),(9,10,'wake'),(10,13,'type'),(13,16,'wave')]
     m=''
     for a,z,mode in timeline:
@@ -126,10 +128,9 @@ def closing():
         if mode=='wake':action=action.replace('dur="2s" begin="0s"','dur="2s" begin="9s"')
         if mode=='sip':action+=group(mug(),0,56,.92)
         else:action+=group(mug(),-49,69,.78)
-        if mode=='wave':action+=move(heart(35,19,.8)+heart(46,10,.45),'0 0;3 -18;0 0',2)
         m+=timed(action,a,z)
-    b+=group(choice(m,mascot('sleep',False)),861,126,3.06)+group(laptop(),933,343,2.15)
-    save('animations/goodnight.svg',1200,304,group(b,0,-85)+frame(1200,304),"Thanks for stopping by DIVYA KUMARI!")
+    b+=group(choice(m,mascot('sleep',False)),942,26,2.22)+group(laptop(),1013,179,1.82)
+    save('animations/goodnight.svg',1200,206,b,'Thanks for stopping by! See you in the next commit. ♡')
 def build():
     banner()
     closing()
