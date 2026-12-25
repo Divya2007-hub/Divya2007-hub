@@ -1,12 +1,12 @@
 # GitHub activity
-25 Dec 2025 – 24 Dec 2026
-- Contributions — 95
-- Indexed commits — 54
+26 Dec 2025 – 25 Dec 2026
+- Contributions — 94
+- Indexed commits — 53
 - Pull requests — 11
 - Issues — 2
 - Public repos — 25
 - Stars earned — 0
-- Active days — 43
+- Active days — 42
 - Streak / best — 0 / 5 d
 
 ## Public repositories by primary language
@@ -20,7 +20,6 @@
 Public search counts for commits, PRs and issues. Languages and stars exclude forks.
 
 ## Active dates (UTC)
-- 2025-12-25 — 1
 - 2026-03-24 — 1
 - 2026-05-12 — 6
 - 2026-05-20 — 1
